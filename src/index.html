@@ -14,224 +14,265 @@ $title = $text . ' ' . $city;
 <html lang="ru">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-    <?= $site_data['html'] ?>
-    <title>
-        <?= $title ?>
-    </title>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+  <?= $site_data['html'] ?>
+  <title>
+    <?= $title ?>
+  </title>
 </head>
 
 <body>
-    <!--Шапка сайта-->
-    <header class="header">
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-12 container">
-                    <div class="header__log">
-                        <div class="header__imgWrp">
-                            <img class="header__img" src="./assets/img/log.svg" alt="Serrurier log">
-                        </div>
-                        <div class="header__btnWrp">
-                            <a class="header__btn" href="tel:111222333"><span>000 111 222 333</span></a>
-                        </div>
-                    </div>
-                </div>
+  <!--Шапка сайта-->
+  <header class="header">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12 container">
+          <div class="header__log">
+            <div class="header__imgWrp">
+              <img class="header__img" src="./assets/img/log.svg" alt="Serrurier log">
             </div>
+            <div class="header__btnWrp">
+              <a class="header__btn" href="tel:111222333"><span>000 111 222 333</span></a>
+            </div>
+          </div>
         </div>
-    </header>
-    <!-- Основное содержимое страницы -->
-    <main class="main">
-        <section class="serrurier">
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-12 container">
-                        <div class="serrurier__box">
-                            <div class="serrurier__left">
-                                <p class="serrurier__dsc">Expert serrurier depuis 2004</p>
-                                <div class="serrurier__imgWrp">
-                                    <img class="serrurier__img" src="./assets/img/mainFon.png" alt="">
-                                </div>
-                                <div class="serrurier__inner">
-                                    <p class="serrurier__grade">⭐⭐⭐⭐⭐ <span>4.9/5</span></p>
-                                    <p class="serrurier__txt"><strong>Plus de 1000 clients satisfaits</strong></p>
-                                </div>
-                            </div>
-                            <div class="serrurier__right">
-                                <p class="serrurier__prof">Professionnel</p>
-                                <h2 class="serrurier__title">Serrurier à +proximité+</h2>
-                                <ul class="serrurier__ul">
-                                    <li>Serrurier d’urgence</li>
-                                    <li>Intervention en 30 min</li>
-                                </ul>
-                                <div class="serrurier__btnWrp">
-                                    <a href="tel:111222333" class="serrurier__btn"><span>Appelez maintenant</span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+      </div>
+    </div>
+  </header>
+  <!-- Основное содержимое страницы -->
+  <main class="main">
+    <section class="serrurier">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12 container">
+            <div class="serrurier__box">
+              <div class="serrurier__left">
+                <p class="serrurier__dsc">Expert serrurier depuis 2004</p>
+                <div class="serrurier__imgWrp">
+                  <img class="serrurier__img" src="./assets/img/mainFon.png" alt="">
                 </div>
-            </div>
-        </section>
-        <section class="whyTrustUs">
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-12 container">
-                        <div class="whyTrustUs__box">
-                            <div class="whyTrustUs__left">
-                                <h2 class="whyTrustUs__title">Pourquoi nous faire confiance ?</h2>
-                                <p class="whyTrustUs__dsc">Des centaines de clients nous recommandent chaque mois.</p>
-                                <div class="whyTrustUs__imgWrp">
-                                    <img class="whyTrustUs__img" src="./assets/img/mainFon2.png" alt="">
-                                </div>
-                            </div>
-                            <div class="whyTrustUs__right">
-                                <ul class="whyTrustUs__ul">
-                                    <li>Intervention rapide – moins de 30 min </li>
-                                    <li>Prix clairs – devis gratuit par téléphone</li>
-                                    <li>Ouverture sans dégât – toutes portes </li>
-                                    <li>Disponible 24h/24</li>
-                                </ul>
-                                <div class="whyTrustUs__btnWrp">
-                                    <a class="whyTrustUs__btn" href="tel:111222333">Appelez maintenant et soyez dépanné
-                                        dans l’heure <span>000 111 222 333</span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="serrurier__inner">
+                  <p class="serrurier__grade">⭐⭐⭐⭐⭐ <span>4.9/5</span></p>
+                  <p class="serrurier__txt"><strong>Plus de 1000 clients satisfaits</strong></p>
                 </div>
-            </div>
-        </section>
-        <section class="howDoesItWork">
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-12 container">
-                        <div class="howDoesItWork__box">
-                            <h2 class="howDoesItWork__title">Comment ça se passe, à +proximité+ ?</h2>
-                            <p class="howDoesItWork__dsc">Disponible rapidement, partout à <strong>+proximité+</strong>.
-                            </p>
-                            <div class="howDoesItWork__inner">
-                                <div class="howDoesItWork__imgWrp">
-                                    <img class="howDoesItWork__img" src="./assets/img/tel.jpg" alt="">
-                                </div>
-                                <p class="howDoesItWork__txt">Vous appelez – nous estimons le prix gratuitement</p>
-                            </div>
-                            <div class="howDoesItWork__inner">
-                                <div class="howDoesItWork__imgWrp">
-                                    <img class="howDoesItWork__img" src="./assets/img/car.jpg" alt="">
-                                </div>
-                                <p class="howDoesItWork__txt">Un serrurier se déplace en moins de 30 minutes</p>
-                            </div>
-                            <div class="howDoesItWork__inner">
-                                <div class="howDoesItWork__imgWrp">
-                                    <img class="howDoesItWork__img" src="./assets/img/key.jpg" alt="">
-                                </div>
-                                <p class="howDoesItWork__txt">Ouverture rapide sans dégât</p>
-                            </div>
-                            <div class="howDoesItWork__inner">
-                                <div class="howDoesItWork__imgWrp">
-                                    <img class="howDoesItWork__img" src="./assets/img/card.jpg" alt="">
-                                </div>
-                                <p class="howDoesItWork__txt">Vous payez ce qui a été annoncé – pas de surprise</p>
-                            </div>
-                            <p class="howDoesItWork__24">Disponible 24h/24 – appelez maintenant et soyez dépanné
-                                rapidement.</p>
-                            <div class="howDoesItWork__btnWrp">
-                                <a href="tel:111222333" class="howDoesItWork__btn"><span>000 111 222 333</span></a>
-                            </div>
-                        </div>
-                    </div>
+              </div>
+              <div class="serrurier__right">
+                <p class="serrurier__prof">Professionnel</p>
+                <h2 class="serrurier__title">Serrurier à +proximité+</h2>
+                <ul class="serrurier__ul">
+                  <li>Serrurier d’urgence</li>
+                  <li>Intervention en 30 min</li>
+                </ul>
+                <div class="serrurier__btnWrp">
+                  <a href="tel:111222333" class="serrurier__btn"><span>Appelez maintenant</span></a>
                 </div>
+              </div>
             </div>
-        </section>
-
-        <section id="anchorForm" class='forms'>
-            <div class='forms__wrapper'>
-                <div class='container-fluid'>
-                    <div class='row'>
-                        <div class='col-12 container'>
-                            <div class='forms__box'>
-                                <h2 class='forms__title'>Kontaktieren Sie uns:</h2>
-                                <form id='jq_form' class='mb-0 mt-3'>
-                                    <div class='my-0'>
-                                        <input class='form-control' placeholder='Name' name='jq_name' type='text'>
-                                        <div id='jq_name'
-                                            style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
-                                            Dies ist ein Pflichtfeld.</div>
-                                    </div>
-                                    <div class='my-4'>
-                                        <input class='form-control' placeholder='Telefonnummer' name='jq_phone'
-                                            type='text'>
-                                        <div id='jq_phone'
-                                            style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
-                                            Dies ist ein Pflichtfeld.</div>
-                                    </div>
-                                    <div class='my-4'>
-                                        <input class='form-control' placeholder='Straße' name='jq_street' type='text'>
-                                        <div id='jq_street'
-                                            style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
-                                            Dies ist ein Pflichtfeld.</div>
-                                    </div>
-                                    <div class='my-4'>
-                                        <input class='form-control' placeholder='Postleitzahl/Stadt' name='jq_city'
-                                            type='text'>
-                                        <div id='jq_city'
-                                            style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
-                                            Dies ist ein Pflichtfeld.</div>
-                                    </div>
-                                    <div class='my-4'>
-                                        <input class='form-control' placeholder='E-mail' name='jq_email' type='text'>
-                                        <div id='jq_email'
-                                            style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
-                                            Dies ist ein Pflichtfeld.</div>
-                                    </div>
-                                    <div class='my-4'>
-                                        <textarea rows='3' class='form-control' name='jq_text'
-                                            placeholder='Beschreibung'></textarea>
-                                        <div id='jq_text'
-                                            style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
-                                            Dies ist ein Pflichtfeld.</div>
-                                    </div>
-                                    <div>
-                                        <input class='btn  text-uppercase fw-bold mb-0 px-3 py-2 forms__button'
-                                            type='submit' id='jq_submit' value='Senden'>
-                                    </div>
-                                    <div id='jq_success' style='display:none'>Vielen Dank für Ihre Anfrage. Unsere
-                                        Mitarbeiter werden sich in Kürze bei Ihnen melden.</div>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class='btnFixedD'>
-            <div class='btnFixedD__box'>
-                <a class="btnFixedD__btn" href="<?= $phone_href ?>"><img class="btnFixedD__img"
-                        src="assets/icons/telephone-fill.svg" alt=""></a>
-            </div>
-        </section>
-        <section class='btnFixed'>
-            <div class='btnFixed__box'>
-                <a class="btnFixed__btn" href="<?= $phone_href ?>"><span>111222333</span></a>
-            </div>
-        </section>
-    </main>
-    <!--Нижний колонтитул страницы-->
-    <footer class="footer">
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-12 container">© 2025</div>
-            </div>
+          </div>
         </div>
+      </div>
+    </section>
+    <section class="whyTrustUs">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12 container">
+            <div class="whyTrustUs__box">
+              <div class="whyTrustUs__left">
+                <h2 class="whyTrustUs__title">Pourquoi nous faire confiance ?</h2>
+                <p class="whyTrustUs__dsc">Des centaines de clients nous recommandent chaque mois.</p>
+                <div class="whyTrustUs__imgWrp">
+                  <img class="whyTrustUs__img" src="./assets/img/mainFon2.png" alt="">
+                </div>
+              </div>
+              <div class="whyTrustUs__right">
+                <ul class="whyTrustUs__ul">
+                  <li>Intervention rapide – moins de 30 min </li>
+                  <li>Prix clairs – devis gratuit par téléphone</li>
+                  <li>Ouverture sans dégât – toutes portes </li>
+                  <li>Disponible 24h/24</li>
+                </ul>
+                <div class="whyTrustUs__btnWrp">
+                  <a class="whyTrustUs__btn" href="tel:111222333">Appelez maintenant et soyez dépanné
+                    dans l’heure <span>000 111 222 333</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="howDoesItWork">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12 container">
+            <div class="howDoesItWork__box">
+              <h2 class="howDoesItWork__title">Comment ça se passe, à +proximité+ ?</h2>
+              <p class="howDoesItWork__dsc">Disponible rapidement, partout à <strong>+proximité+</strong>.
+              </p>
+              <div class="howDoesItWork__inner">
+                <div class="howDoesItWork__imgWrp">
+                  <img class="howDoesItWork__img" src="./assets/img/tel.jpg" alt="">
+                </div>
+                <p class="howDoesItWork__txt">Vous appelez – nous estimons le prix gratuitement</p>
+              </div>
+              <div class="howDoesItWork__inner">
+                <div class="howDoesItWork__imgWrp">
+                  <img class="howDoesItWork__img" src="./assets/img/car.jpg" alt="">
+                </div>
+                <p class="howDoesItWork__txt">Un serrurier se déplace en moins de 30 minutes</p>
+              </div>
+              <div class="howDoesItWork__inner">
+                <div class="howDoesItWork__imgWrp">
+                  <img class="howDoesItWork__img" src="./assets/img/key.jpg" alt="">
+                </div>
+                <p class="howDoesItWork__txt">Ouverture rapide sans dégât</p>
+              </div>
+              <div class="howDoesItWork__inner">
+                <div class="howDoesItWork__imgWrp">
+                  <img class="howDoesItWork__img" src="./assets/img/card.jpg" alt="">
+                </div>
+                <p class="howDoesItWork__txt">Vous payez ce qui a été annoncé – pas de surprise</p>
+              </div>
+              <p class="howDoesItWork__24">Disponible 24h/24 – appelez maintenant et soyez dépanné
+                rapidement.</p>
+              <div class="howDoesItWork__btnWrp">
+                <a href="tel:111222333" class="howDoesItWork__btn"><span>000 111 222 333</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="services">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12 container">
+            <div class="services__box">
+              <h2 class="services__title">Nos services de serrurerie à +proximité+</h2>
+              <div class="services__inner">
+                <div class="services__imgWrp">
+                  <img class="services__img" src="./assets/img/door.jpg" alt="">
+                </div>
+                <p class="services__txt">Ouverture de porte claquée (sans dommages)</p>
+              </div>
+              <div class="services__inner">
+                <div class="services__imgWrp">
+                  <img class="services__img" src="./assets/img/keys.jpg" alt="">
+                </div>
+                <p class="services__txt">Changement de serrure (effraction, usure, après locataire)</p>
+              </div>
+              <div class="services__inner">
+                <div class="services__imgWrp">
+                  <img class="services__img" src="./assets/img/safe.jpg" alt="">
+                </div>
+                <p class="services__txt">Installation de serrure multipoints</p>
+              </div>
+              <div class="services__inner">
+                <div class="services__imgWrp">
+                  <img class="services__img" src="./assets/img/keys2.jpg" alt="">
+                </div>
+                <p class="services__txt">Renforcement de porte blindée</p>
+              </div>
+              <div class="services__inner">
+                <div class="services__imgWrp">
+                  <img class="services__img" src="./assets/img/opendoor.jpg" alt="">
+                </div>
+                <p class="services__txt">Dépannage serrure électronique (badge, digicode)</p>
+              </div>
+              <div class="services__inner">
+                <div class="services__imgWrp">
+                  <img class="services__img" src="./assets/img/shild.jpg" alt="">
+                </div>
+                <p class="services__txt">Sécurisation après cambriolage</p>
+              </div>
+              <div class="services__btnWrp">
+                <a href="tel:111222333" class="services__btn"><span>000 111 222 333</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    </footer>
-    <!--Style-->
-    <link href="assets/css/reset.css" rel="stylesheet">
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/css/style.min.css" rel="stylesheet">
+    <section id="anchorForm" class='forms'>
+      <div class='forms__wrapper'>
+        <div class='container-fluid'>
+          <div class='row'>
+            <div class='col-12 container'>
+              <div class='forms__box'>
+                <h2 class='forms__title'>Kontaktieren Sie uns:</h2>
+                <form id='jq_form' class='mb-0 mt-3'>
+                  <div class='my-0'>
+                    <input class='form-control' placeholder='Name' name='jq_name' type='text'>
+                    <div id='jq_name' style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
+                      Dies ist ein Pflichtfeld.</div>
+                  </div>
+                  <div class='my-4'>
+                    <input class='form-control' placeholder='Telefonnummer' name='jq_phone' type='text'>
+                    <div id='jq_phone' style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
+                      Dies ist ein Pflichtfeld.</div>
+                  </div>
+                  <div class='my-4'>
+                    <input class='form-control' placeholder='Straße' name='jq_street' type='text'>
+                    <div id='jq_street' style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
+                      Dies ist ein Pflichtfeld.</div>
+                  </div>
+                  <div class='my-4'>
+                    <input class='form-control' placeholder='Postleitzahl/Stadt' name='jq_city' type='text'>
+                    <div id='jq_city' style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
+                      Dies ist ein Pflichtfeld.</div>
+                  </div>
+                  <div class='my-4'>
+                    <input class='form-control' placeholder='E-mail' name='jq_email' type='text'>
+                    <div id='jq_email' style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
+                      Dies ist ein Pflichtfeld.</div>
+                  </div>
+                  <div class='my-4'>
+                    <textarea rows='3' class='form-control' name='jq_text' placeholder='Beschreibung'></textarea>
+                    <div id='jq_text' style='font-weight:700;font-size:15px;color:red;padding-top:2px;display:none'>
+                      Dies ist ein Pflichtfeld.</div>
+                  </div>
+                  <div>
+                    <input class='btn  text-uppercase fw-bold mb-0 px-3 py-2 forms__button' type='submit' id='jq_submit'
+                      value='Senden'>
+                  </div>
+                  <div id='jq_success' style='display:none'>Vielen Dank für Ihre Anfrage. Unsere
+                    Mitarbeiter werden sich in Kürze bei Ihnen melden.</div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class='btnFixedD'>
+      <div class='btnFixedD__box'>
+        <a class="btnFixedD__btn" href="<?= $phone_href ?>"><img class="btnFixedD__img"
+            src="assets/icons/telephone-fill.svg" alt=""></a>
+      </div>
+    </section>
+    <section class='btnFixed'>
+      <div class='btnFixed__box'>
+        <a class="btnFixed__btn" href="<?= $phone_href ?>"><span>111222333</span></a>
+      </div>
+    </section>
+  </main>
+  <!--Нижний колонтитул страницы-->
+  <footer class="footer">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12 container">© 2025</div>
+      </div>
+    </div>
+
+  </footer>
+  <!--Style-->
+  <link href="assets/css/reset.css" rel="stylesheet">
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.min.css" rel="stylesheet">
 </body>
 
 </html>
