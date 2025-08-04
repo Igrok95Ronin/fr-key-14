@@ -43,8 +43,15 @@ body{
 
 :root{
     --maxWidth: 1200px;
-    --btnColorFixed: #000;
-    --mainColor: #000
+    --btnColorFixed: #ffcc03;
+    --mainColor: #2577e3;
+    --headerBg: #ffffff;
+    --headerShadow: rgba(0, 0, 0, 0.1);
+    --textDark: #2c3e50;
+    --textGray: #7f8c8d;
+    --goldAccent: #f39c12;
+    --trustBlue: #34495e;
+    --lightGray: #f8f9fa;
 }
 
 @mixin h1Title{
