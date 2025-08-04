@@ -1,6 +1,327 @@
-footer {
-    background-color: #333;
-    color: #fff;
-    font-weight: 700;
-    padding: 13px 0;
+.footer {
+    background: linear-gradient(135deg, var(--trustBlue) 0%, #1a5490 50%, var(--mainColor) 100%);
+    padding: 60px 0 40px 0;
+    position: relative;
+    overflow: hidden;
+    margin-top: 50px;
+    
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 100%;
+        background: 
+            radial-gradient(circle at 25% 25%, rgba(243, 156, 18, 0.08) 0%, transparent 50%),
+            radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.03) 0%, transparent 40%),
+            linear-gradient(45deg, transparent 30%, rgba(243, 156, 18, 0.02) 50%, transparent 70%);
+        pointer-events: none;
+        animation: footerGlow 20s ease-in-out infinite;
+    }
+    
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, 
+            var(--goldAccent) 0%, 
+            #ffffff 20%, 
+            var(--goldAccent) 40%, 
+            #ffffff 60%, 
+            var(--goldAccent) 80%, 
+            #ffffff 100%);
+        background-size: 400% 100%;
+        animation: footerTopShine 8s ease-in-out infinite;
+    }
+    
+    // Декоративные элементы
+    .container {
+        position: relative;
+        
+        &::before {
+            content: '🔒';
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            font-size: 40px;
+            opacity: 0.1;
+            animation: lockFloat 12s ease-in-out infinite;
+            
+            @media (max-width: 768px) {
+                font-size: 30px;
+                left: 15px;
+                top: -15px;
+            }
+        }
+        
+        &::after {
+            content: '⚡';
+            position: absolute;
+            top: -25px;
+            right: 20px;
+            font-size: 35px;
+            opacity: 0.1;
+            animation: sparkFloat 10s ease-in-out infinite;
+            
+            @media (max-width: 768px) {
+                font-size: 25px;
+                right: 15px;
+                top: -20px;
+            }
+        }
+    }
+}
+
+// Наследуем стандартные стили для .container-fluid и .row
+
+.footer .col-12 {
+    text-align: center;
+    position: relative;
+    
+    // Основной контент копирайта
+    color: #ffffff;
+    font-size: clamp(16px, 2.5vw, 20px);
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 25px 20px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(248, 249, 250, 0.05) 100%);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 
+        0 8px 25px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+    
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, 
+            transparent, 
+            rgba(255, 255, 255, 0.1), 
+            transparent);
+        transition: left 3s ease;
+        animation: copyrightShine 6s ease-in-out infinite;
+    }
+    
+    &::after {
+        content: '©';
+        position: absolute;
+        top: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 30px;
+        color: var(--goldAccent);
+        opacity: 0.3;
+        font-weight: 700;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        animation: copyrightFloat 8s ease-in-out infinite;
+    }
+    
+    // Дополнительная информация
+    &:hover {
+        transform: translateY(-3px);
+        box-shadow: 
+            0 15px 40px rgba(0, 0, 0, 0.25),
+            inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        
+        &::before {
+            left: 100%;
+        }
+        
+        &::after {
+            opacity: 0.6;
+            transform: translateX(-50%) scale(1.1);
+        }
+    }
+    
+    @media (max-width: 768px) {
+        padding: 20px 15px;
+        border-radius: 12px;
+    }
+}
+
+.footer .container {
+    max-width: var(--maxWidth);
+    margin: 0 auto;
+    padding: 0 15px;
+    position: relative;
+    
+    // Дополнительные декоративные элементы
+    &::before {
+        z-index: 1;
+    }
+    
+    &::after {
+        z-index: 1;
+    }
+    
+    // Добавим еще декоративные элементы
+    .col-12::before {
+        content: '';
+        position: absolute;
+        bottom: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 3px;
+        background: linear-gradient(90deg, 
+            transparent, 
+            var(--goldAccent), 
+            transparent);
+        border-radius: 2px;
+        opacity: 0.6;
+        animation: footerUnderline 4s ease-in-out infinite;
+    }
+    
+    .col-12:hover::before {
+        width: 120px;
+        opacity: 1;
+    }
+}
+
+// Расширенная версия футера (если нужно добавить больше контента)
+.footer--extended {
+    padding: 80px 0 50px 0;
+    
+    .footer__content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin-bottom: 40px;
+        
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+    }
+    
+    .footer__section {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(248, 249, 250, 0.04) 100%);
+        padding: 30px 25px;
+        border-radius: 15px;
+        backdrop-filter: blur(5px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        transition: all 0.3s ease;
+        
+        &:hover {
+            transform: translateY(-5px);
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(248, 249, 250, 0.06) 100%);
+        }
+        
+        h3 {
+            color: var(--goldAccent);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        p, a {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 14px;
+            line-height: 1.6;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            
+            &:hover {
+                color: var(--goldAccent);
+            }
+        }
+    }
+}
+
+// Анимации
+@keyframes footerGlow {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+@keyframes footerTopShine {
+    0%, 100% {
+        background-position: 0% 0%;
+    }
+    50% {
+        background-position: 100% 0%;
+    }
+}
+
+@keyframes lockFloat {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-8px) rotate(3deg);
+    }
+    50% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    75% {
+        transform: translateY(-5px) rotate(-3deg);
+    }
+}
+
+@keyframes sparkFloat {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.1;
+    }
+    25% {
+        transform: translateY(-10px) rotate(15deg);
+        opacity: 0.15;
+    }
+    50% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.1;
+    }
+    75% {
+        transform: translateY(-6px) rotate(-15deg);
+        opacity: 0.12;
+    }
+}
+
+@keyframes copyrightShine {
+    0%, 100% {
+        left: -100%;
+    }
+    50% {
+        left: 100%;
+    }
+}
+
+@keyframes copyrightFloat {
+    0%, 100% {
+        transform: translateX(-50%) translateY(0px);
+        opacity: 0.3;
+    }
+    50% {
+        transform: translateX(-50%) translateY(-5px);
+        opacity: 0.5;
+    }
+}
+
+@keyframes footerUnderline {
+    0%, 100% {
+        opacity: 0.6;
+        transform: translateX(-50%) scaleX(1);
+    }
+    50% {
+        opacity: 1;
+        transform: translateX(-50%) scaleX(1.2);
+    }
 }
