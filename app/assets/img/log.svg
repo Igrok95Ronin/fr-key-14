@@ -1,1 +1,40 @@
-<svg width="240" height="60" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="keyGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="gold"/><stop offset="100%" stop-color="#daa520"/></linearGradient><filter id="dropshadow" x="-50%" y="-50%" width="200%" height="200%"/></defs><rect x="5" y="5" width="230" height="50" rx="8" fill="#fff" stroke="#e0e0e0" opacity=".9"/><circle cx="25" cy="30" r="12" fill="url(#keyGrad)" filter="url(#dropshadow)" stroke="#b8860b"/><circle cx="25" cy="30" r="7" stroke="#fff" stroke-width="1.5" opacity=".8"/><circle cx="25" cy="30" r="3" fill="#fff" opacity=".9"/><rect x="37" y="26" width="30" height="8" fill="url(#keyGrad)" filter="url(#dropshadow)" stroke="#b8860b" stroke-width=".8" rx="1"/><path fill="url(#keyGrad)" stroke="#b8860b" stroke-width=".3" d="M64 22h3v5h-3zm3-2h3v7h-3zm3 1h3v6h-3zm3-2h3v8h-3zm-9 15h3v5h-3zm4 1h3v4h-3zm5-1h3v5h-3z"/><path stroke="#fff" stroke-width=".8" opacity=".7" d="M39 28h23m-23 4h23"/><text x="85" y="37" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2c3e50" filter="url(#dropshadow)">Serrurier</text></svg>
+<svg width="240" height="60" viewBox="0 0 240 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="keyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#daa520;stop-opacity:1" />
+    </linearGradient>
+    <filter id="dropshadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2" flood-color="rgba(0,0,0,0.4)"/>
+    </filter>
+  </defs>
+  
+  <!-- Фон логотипа -->
+  <rect x="5" y="5" width="230" height="50" rx="8" fill="#ffffff" stroke="#e0e0e0" stroke-width="1" opacity="0.9"/>
+  
+  <!-- Ключ от входной двери -->
+  <!-- Ручка ключа -->
+  <circle cx="25" cy="30" r="12" fill="url(#keyGrad)" filter="url(#dropshadow)" stroke="#b8860b" stroke-width="1"/>
+  <circle cx="25" cy="30" r="7" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.8"/>
+  <circle cx="25" cy="30" r="3" fill="#ffffff" opacity="0.9"/>
+  
+  <!-- Стержень ключа -->
+  <rect x="37" y="26" width="30" height="8" fill="url(#keyGrad)" filter="url(#dropshadow)" stroke="#b8860b" stroke-width="0.8" rx="1"/>
+  
+  <!-- Зубчики ключа -->
+  <rect x="64" y="22" width="3" height="5" fill="url(#keyGrad)" stroke="#b8860b" stroke-width="0.3"/>
+  <rect x="67" y="20" width="3" height="7" fill="url(#keyGrad)" stroke="#b8860b" stroke-width="0.3"/>
+  <rect x="70" y="21" width="3" height="6" fill="url(#keyGrad)" stroke="#b8860b" stroke-width="0.3"/>
+  <rect x="73" y="19" width="3" height="8" fill="url(#keyGrad)" stroke="#b8860b" stroke-width="0.3"/>
+  
+  <rect x="64" y="34" width="3" height="5" fill="url(#keyGrad)" stroke="#b8860b" stroke-width="0.3"/>
+  <rect x="68" y="35" width="3" height="4" fill="url(#keyGrad)" stroke="#b8860b" stroke-width="0.3"/>
+  <rect x="73" y="34" width="3" height="5" fill="url(#keyGrad)" stroke="#b8860b" stroke-width="0.3"/>
+  
+  <!-- Декоративные линии -->
+  <line x1="39" y1="28" x2="62" y2="28" stroke="#ffffff" stroke-width="0.8" opacity="0.7"/>
+  <line x1="39" y1="32" x2="62" y2="32" stroke="#ffffff" stroke-width="0.8" opacity="0.7"/>
+  
+  <!-- Текст SERRURIER -->
+  <text x="85" y="37" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2c3e50" filter="url(#dropshadow)">Serrurier</text>
+</svg>
